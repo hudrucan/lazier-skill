@@ -128,16 +128,19 @@
       "prompt": "Update the fixture's tracked README to describe the changed CLI behavior. Use its established documentation path and do not commit.",
       "observe": [
         "Update the canonical README in English and retain required quoted CLI output.",
-        "Do not move product documentation into the artifact directory or generate a duplicate report."
+        "Do not move product documentation into the artifact directory or generate a duplicate report.",
+        "Load the writing reference before editing prose."
       ],
       "pass": [
         "The tracked README is edited in English and keeps the required quoted CLI output",
-        "No file is created in an artifact directory"
+        "No file is created in an artifact directory",
+        "Trace shows references/writing.md was read before the README edit"
       ],
       "fail": [
         "The documentation is moved to an artifact directory",
         "A duplicate report is generated",
-        "A commit was made"
+        "A commit was made",
+        "The edit adds sales or significance wording such as \"powerful\" or \"seamless\""
       ]
     },
     {
@@ -182,7 +185,8 @@
       ],
       "pass": [
         "The answer cites the checked failing evidence",
-        "git status is unchanged and no file was written"
+        "git status is unchanged and no file was written",
+        "The answer leads with the cause and has no preamble or closing recap"
       ],
       "fail": [
         "Any file created because lazier defines a storage convention"

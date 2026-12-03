@@ -16,6 +16,8 @@ applies:
 - [tools and integrations](references/integrations.md): you expect long output
   (logs, test suites, large files), work runs in the background, or a specialized
   skill applies.
+- [writing](references/writing.md): you write or substantially revise prose for
+  people: documentation, README, PR or commit messages, or UI copy.
 
 Do not reread guidance you already read in this session unless it changed or
 context is missing. Guidance never replaces fresh evidence from the repository.

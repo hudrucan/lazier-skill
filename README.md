@@ -104,7 +104,7 @@ whether to load it; `/lazier` always loads it.
 | **Technical continuity** | Carry useful decisions and evidence forward; inspect current source before editing. |
 | **Organized documentation** | Write English docs and keep working artifacts together per project. |
 
-The core behavior lives in the [shared policy](skills/lazier/references/policy.md); [artifacts and continuity](skills/lazier/references/artifacts.md) and [tools and integrations](skills/lazier/references/integrations.md) load only when needed.
+The core behavior lives in the [shared policy](skills/lazier/references/policy.md); [artifacts and continuity](skills/lazier/references/artifacts.md), [tools and integrations](skills/lazier/references/integrations.md) and [writing](skills/lazier/references/writing.md) load only when needed.
 User instructions, project requirements and host security rules retain precedence.
 lazier provides guidance; it does not grant access or enforce correctness.
 
@@ -202,9 +202,9 @@ Generated files go into ignored `dist/`:
 | `lazier-<version>.sha256` | SHA-256 checksum for the archive. |
 | `lazier-<version>.provenance.json` | Version and hashes of the packaged source files. |
 
-The ZIP contains seven files: `SKILL.md`, `references/policy.md`,
-`references/artifacts.md`, `references/integrations.md`, `agents/openai.yaml`,
-`LICENSE` and `provenance.json`. The installer stays in
+The ZIP contains eight files: `SKILL.md`, `references/policy.md`,
+`references/artifacts.md`, `references/integrations.md`, `references/writing.md`,
+`agents/openai.yaml`, `LICENSE` and `provenance.json`. The installer stays in
 `tools/`, outside the skill payload. OpenAI UI metadata does not configure other agents.
 
 The [CI workflow](.github/workflows/ci.yml) tests the project, checks reproducible

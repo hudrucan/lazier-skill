@@ -15,8 +15,8 @@ from zipfile import BadZipFile, ZIP_DEFLATED, ZipFile, ZipInfo
 ROOT = Path(__file__).resolve().parent.parent
 NAME = "lazier"
 SKILL = ROOT / "skills" / NAME
-VERSION = "0.11.1"
-REFERENCES = ("policy", "artifacts", "integrations")
+VERSION = "0.12.0"
+REFERENCES = ("policy", "artifacts", "integrations", "writing")
 ARCHIVE = ROOT / "dist" / f"{NAME}-{VERSION}.zip"
 
 
@@ -32,6 +32,7 @@ def source_paths():
         f"{NAME}/references/policy.md": SKILL / "references/policy.md",
         f"{NAME}/references/artifacts.md": SKILL / "references/artifacts.md",
         f"{NAME}/references/integrations.md": SKILL / "references/integrations.md",
+        f"{NAME}/references/writing.md": SKILL / "references/writing.md",
         f"{NAME}/LICENSE": ROOT / "LICENSE",
     }
 

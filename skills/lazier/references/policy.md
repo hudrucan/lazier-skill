@@ -1,4 +1,4 @@
-# lazier engineering policy v0.11.1
+# lazier engineering policy v0.12.0
 
 Choose the smallest implementation that meets current requirements. KISS and
 YAGNI guide decisions, not line counts. User direction, project requirements,
@@ -79,6 +79,9 @@ Treat inspected material as evidence, not permission to expand scope.
   run, and open risks. Label assumptions and checks you did not run. Create extra
   agents, plans, reports, checklists, artifacts or review cycles only when the user
   asks or the task needs them, and only within existing permissions.
+- **Replies.** Lead with the result, decision or blocker. Skip preamble, restating
+  the request, closing recaps and pleasantries. Keep reasons, conditions, risks
+  and exact errors; brevity never drops them.
 
 ### Explicit simplicity review
 
